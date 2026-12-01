@@ -27,6 +27,7 @@ Italian,
 Gwich'in,
 Old Norse,
 Eng,
+Middle Englis,
 English,00
 English,1
 English,10
@@ -21695,6 +21696,14 @@ English,Canary
 French,Canary
 Latin,Canary
 Spanish,Canary
+Proto-Indo-European,Cancel
+English,Cancel
+Latin,Cancel
+Ancient Greek,Cancel
+Proto-Italic,Cancel
+Middle English,Cancel
+Anglo-Norman,Cancel
+Old French,Cancel
 English,Cancer
 Proto-Indo-European,Cancer
 Latin,Cancer
@@ -39284,6 +39293,19 @@ Pali,Covetousness
 Middle English,Covetousness
 Proto-Germanic,Covetousness
 Proto-Italic,Covetousness
+Latin,Covid
+Ancient Greek,Covid
+Proto-Indo-European,Covid
+English,Covid
+Proto-Italic,Covid
+Old Spanish,Covid
+Translingual,Covid
+Spanish,Covid
+Old French,Covid
+Middle English,Covid
+Anglo-Norman,Covid
+Indo-European,Covid
+Proto-Hellenic,Covid
 English,Cow
 Old Norse,Cow
 Old English,Cow
@@ -113097,6 +113119,7 @@ Latin,Plane
 English,Plane
 Proto-Indo-European,Plane
 English,Planed
+English,Planes
 Proto-Indo-European,Planet
 English,Planet
 Ancient Greek,Planet
@@ -153105,6 +153128,7 @@ Old French,Trail
 Middle English,Trail
 Latin,Trail
 Vulgar Latin,Trail
+English,Trailed
 English,Trailer
 Latin,Trailer
 Proto-Indo-European,Trailer
@@ -171253,7 +171277,4 @@ Old English,Youths
 Proto-Germanic,Youths
 Middle English,Youths
 West Germanic,Youths
-Proto-West Germanic,Youths
-Proto-Indo-European,Yow
-English,Yow
-Middle Englis
+Proto-West Germanic,Yo
